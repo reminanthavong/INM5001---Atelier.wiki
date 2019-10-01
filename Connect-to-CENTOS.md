@@ -1,9 +1,9 @@
-=======================================================
-=== Windows semble avoir un probleme avec postgres
-=== J'ai un serveur linux que vous
-=== pouvez utiliser pour connecter
-=== au BDs
-=======================================================
+### =======================================================
+### === Windows semble avoir un probleme avec postgres
+### === J'ai un serveur linux que vous
+### === pouvez utiliser pour connecter
+### === au BDs
+### =======================================================
 
 1) SSH (Avec Putty ou autre) to vsocentos.ddns.net
 
