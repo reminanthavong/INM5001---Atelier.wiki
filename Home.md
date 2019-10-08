@@ -24,4 +24,4 @@ Welcome to the INM5001---Atelier wiki!
 
 **N’hésitez pas à ajouter autre chose s'il en manque !
 
- 
+ ![](https://github.com/reminanthavong/INM5001---Atelier/blob/master/Graph.png)
