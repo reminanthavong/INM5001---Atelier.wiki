@@ -35,3 +35,13 @@ Le KANBAN board retrouve 5 EPIC:
           - Deployment (MVP 1) : (On retrouve les récits/taches pour le deployment projet en MVP 1)
           
 Lien: https://app.asana.com/0/1140162357570269/board
+
+
+You have been invited to join Nanthavong, Remi's room for a meeting.
+Bell Enterprise Total Connect Users:
+Join Nanthavong, Remi's room in Bell Enterprise Total Connect.
+
+Guest Participants:
+https://collaborate.bell.ca/bcc?join=UmVtaSBOYW50aGF2b25nLHJlbWkubmFudGhhdm9uZ0BiZWxsLmNvcnAuYmNlLmNhLHRlMzU0NSxxNngyeXE=
+
+Audio Only: 5147368043,5485808#
