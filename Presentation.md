@@ -19,3 +19,16 @@ L’équipe est formé de quatre membres.
 | Mourad  Latoui | Développeur |
 | Kayla Louis  | Développeur, rédaction de la documentation |
 | Alexandre Lauzon | Développeur  |
+
+## Les technologies utilisées (langages, BD, etc)
+
+## L’architecture et la conception de l’application
+
+## Retour obligatoire sur votre expérience avec
+### L’analyse, la planification et le gestionnaire de tâches
+### Le processus de travail avec Git
+### Les tests automatisés
+
+## Les problèmes rencontrés et les leçons apprises
+
+## Démo des fonctions du logiciel, et des tests
