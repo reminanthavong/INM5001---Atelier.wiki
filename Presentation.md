@@ -31,6 +31,26 @@ L’équipe est formé de quatre membres.
 
 ## Les problèmes rencontrés et les leçons apprises
 
+**Au niveau technique**
+
+Dans l’ensemble, ce qui a été difficile, c’est de se familiariser avec un nouvel environnement de travail., de nouvelles librairies et de nouveaux outils. Aucun de nous n’avions travaillés avec nodejs. Cela a été tout un apprentissage. Nous manquons tous d’expérience.
+
+Nous avons également perdu beaucoup de temps à tenter d’utiliser typescript pour ce projet, langage qu’aucun de nous ne connaissions. Pour nous faciliter le travail, nous avons finalement décider d’utiliser javascript.
+
+**Au niveau organisationnel**
+
+Nous avons une bonne communication. Nous n’avons pas rencontré de problème organisationnel.
+
+**Solution trouvées aux difficultés**
+
+Chacun de nous avions une partie spécifique à travailler. Ce qui nous aide est travailler en équipe et de demander de l’aide aux autres membres lorsque nous sommes bloqués. 
+
+Nous avons également chacun mis beaucoup de temps et d’effort. Chacun de nous à dû faire de la recherche, lire des exemples et écouter des tutoriels sur youtube pour apprendre.
+
+**Leçons apprises**
+
+Chacun de nous a appris des leçons différentes. Un des membres aurait commencé tout de suite à utiliser javascript pour ne pas perdre de temps avec typescript. Un autre a manqué de temps et aurait dû commencer à travailler plus tôt au lieu d’essayer de tout comprendre avant de s’y mettre. 
+
 ## Démo des fonctions du logiciel, et des tests
 
 https://prodcalendrier.herokuapp.com/
