@@ -30,8 +30,11 @@ L’équipe est formé de quatre membres.
 
 ## Retour obligatoire sur votre expérience avec
 ### L’analyse, la planification et le gestionnaire de tâches
+TBA
 ### Le processus de travail avec Git
+TBA
 ### Les tests automatisés
+TBA
 
 ## Les problèmes rencontrés et les leçons apprises
 
