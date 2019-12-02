@@ -1,3 +1,12 @@
+# Consigne
+1. La durée de la présentation est de 25 minutes maximum (c’est court) et vous êtes pénalisés si vous dépassez
+1. Pas plus de 12-14 diapos + démo du logiciel
+1. Vous pouvez confier la présentation devant le groupe à un seul membre ou à plusieurs, c’est votre décision
+1. Si vous voulez que plusieurs personnes présentent le projet, assurez-vous d’harmoniser votre présentation (acétates) et de respecter la limite de temps
+1. L’ordre des présentations se fera sur une base de “premier arrivé-premier servi” ou tirage au sort si pas de volontaire. Arrivez à l’heure!
+1. Assurez-vous d’avoir testé votre présentation au cours précédant. Si vous perdez du temps avec des problèmes techniques, vous perdez du temps de présentation.
+
+
 # Contenu
 * Présentation de l’équipe, rôles et responsabilités
 * Les technologies utilisées (langages, BD, etc)
