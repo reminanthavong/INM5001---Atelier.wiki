@@ -22,6 +22,8 @@ L’équipe est formé de quatre membres.
 
 ## Les technologies utilisées (langages, BD, etc)
 
+![](https://github.com/reminanthavong/INM5001---Atelier/blob/master/Les%20technologies%20utilis%C3%A9es.png?raw=true)
+
 ## L’architecture et la conception de l’application
 
 ## Retour obligatoire sur votre expérience avec
