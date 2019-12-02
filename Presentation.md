@@ -26,6 +26,8 @@ L’équipe est formé de quatre membres.
 
 ## L’architecture et la conception de l’application
 
+![](https://github.com/reminanthavong/INM5001---Atelier/blob/master/Graph.png)
+
 ## Retour obligatoire sur votre expérience avec
 ### L’analyse, la planification et le gestionnaire de tâches
 ### Le processus de travail avec Git
