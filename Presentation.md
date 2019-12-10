@@ -40,11 +40,13 @@ L’équipe est formé de quatre membres.
 
 ## Retour obligatoire sur votre expérience avec
 ### L’analyse, la planification et le gestionnaire de tâches
-TBA
+Analyse: Partie NODE JS, VUEJS
+Planification: SCRUM, SPRINT, SCRUM, COMMUNICATION
+Gestionnaire de taches: ASANA
 ### Le processus de travail avec Git
-TBA
+Branchs
 ### Les tests automatisés
-TBA
+Learn from scratch
 
 ## Les problèmes rencontrés et les leçons apprises
 
@@ -53,6 +55,18 @@ TBA
 Dans l’ensemble, ce qui a été difficile, c’est de se familiariser avec un nouvel environnement de travail., de nouvelles librairies et de nouveaux outils. Aucun de nous n’avions travaillés avec nodejs. Cela a été tout un apprentissage. Nous manquons tous d’expérience.
 
 Nous avons également perdu beaucoup de temps à tenter d’utiliser typescript pour ce projet, langage qu’aucun de nous ne connaissions. Pour nous faciliter le travail, nous avons finalement décider d’utiliser javascript.
+
+Lier Frontend et Backend
+
+Apprendre VUEJS
+
+Limition API
+
+Tradruire NODEJS en VUEJS
+
+Refactor
+
+Librairy test
 
 **Au niveau organisationnel**
 
@@ -67,6 +81,9 @@ Nous avons également chacun mis beaucoup de temps et d’effort. Chacun de nous
 **Leçons apprises**
 
 Chacun de nous a appris des leçons différentes. Un des membres aurait commencé tout de suite à utiliser javascript pour ne pas perdre de temps avec typescript. Un autre a manqué de temps et aurait dû commencer à travailler plus tôt au lieu d’essayer de tout comprendre avant de s’y mettre. 
+
+Programmer en full stack
+Commencer avec un technologie moderne
 
 ## Démo des fonctions du logiciel, et des tests
 
