@@ -8,7 +8,7 @@
 
 
 # Contenu
-* Présentation de l’équipe, rôles et responsabilités
+* Introduction + Présentation de l’équipe, rôles et responsabilités
 * Les technologies utilisées (langages, BD, etc)
 * L’architecture et la conception de l’application
 * Retour obligatoire sur votre expérience avec
