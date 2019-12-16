@@ -48,7 +48,7 @@ Vue qu'on n`était tous nouveau dans la programmation WEB, donc est aller avec d
 
 **Planification:** Le travail d'équipe et la communication étaient nos élément clés. Un groupe Facebook pour les mis-à-jour et un SCRUM hebdomadaire. On n'a pas eu de besoin pour faire un daily SCRUM. Chaque lundi on se rencontrait. On passe à travers le board ASANA pour avoir un statue de nos priorité.
 
-On s`est fixer un objectif (SPRINT) au deux semaine (parfois 3) pour compléter une séries fonctions. Le projet était divisé en MVP.
+On s`est fixer un objectif (SPRINT) au deux semaine (parfois 3) pour s`assurer qu`on est à la bonne voie. Le projet était divisé en MVP.
 
 **MVP 1:** Avoir un site web dans le cloud avec les fonctions de base
 
