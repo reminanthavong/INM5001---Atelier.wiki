@@ -40,16 +40,15 @@ L’équipe est formé de quatre membres.
 
 ## Retour obligatoire sur votre expérience avec
 ### L’analyse, la planification et le gestionnaire de tâches
-**Analyse:** Pour arriver à la solution, en équipe on n'a découpé la solution partie par partie. En commencant par le schéma
-de la BD, après comment on allait faire les requêtes vers la BD. 
+**Analyse:** Pour arriver à la solution, en équipe on n'a découpé la solution partie par partie. En commencant par le schéma de la BD. Une fois c'était fait, comment on allait faire les requêtes vers la BD. 
 
-Pour la partie WEB, on a organisé nos fonctions par page (Afficher Horaire, Gestion Horaire, Gestion Employés, Page Employés) et on a décidé d'utiliser du JavaScript (TypeScript).
+Pour la partie WEB, on a organisé nos fonctions par page (Login, Afficher Horaire, Gestion Horaire, Gestion Employés, Page Employés) et on a décidé d'utiliser du JavaScript (TypeScript).
 
-Vue qu'on n`était tous nouveau dans la programmation WEB, donc est aller avec du NodeJS parce que le learning curve était plus facile et pour avoir un livrable. Par la suite, on a choisi VUEJS.
+Vue qu'on n`était tous nouveau dans la programmation WEB, donc est aller avec du NodeJS avec Express parce que le learning curve était plus facile et pour avoir un livrable. Par la suite, on a choisi VUEJS.
 
-**Planification:** Le travail d'équipe et la communication étaient nos élément clés. Groupe Facebook pour les updates et un weekly SCRUM. On n'a pas eu de besoin pour faire un daily SCRUM. Chaque lundi on se rencontrait. On passe à traver le board ASANA pour avoir un status de nos priorité.
+**Planification:** Le travail d'équipe et la communication étaient nos élément clés. Groupe Facebook pour les updates et un weekly SCRUM. On n'a pas eu de besoin pour faire un daily SCRUM. Chaque lundi on se rencontrait. On passe à travers le board ASANA pour avoir un status de nos priorité.
 
-On s`est fixer un objectif (SPRINT) au deux semaine (parfois 3) pour compléter notre projet. Le projet était divisé en MVP.
+On s`est fixer un objectif (SPRINT) au deux semaine (parfois 3) pour compléter une séries fonctions. Le projet était divisé en MVP.
 
 **MVP 1:** Avoir un site web dans le cloud avec les fonctions de base
 
