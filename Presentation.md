@@ -46,7 +46,7 @@ Pour la partie WEB, on a décidé d'utiliser du JavaScript (TypeScript). On a or
 
 Vue qu'on n`était tous nouveau dans la programmation WEB, donc est aller avec du NodeJS avec Express parce que le learning curve était plus facile et pour avoir un livrable. Par la suite, on a choisi VUEJS.
 
-**Planification:** Le travail d'équipe et la communication étaient nos élément clés. Groupe Facebook pour les updates et un weekly SCRUM. On n'a pas eu de besoin pour faire un daily SCRUM. Chaque lundi on se rencontrait. On passe à travers le board ASANA pour avoir un status de nos priorité.
+**Planification:** Le travail d'équipe et la communication étaient nos élément clés. Un groupe Facebook pour les mis-à-jour et un SCRUM hebdomadaire. On n'a pas eu de besoin pour faire un daily SCRUM. Chaque lundi on se rencontrait. On passe à travers le board ASANA pour avoir un statue de nos priorité.
 
 On s`est fixer un objectif (SPRINT) au deux semaine (parfois 3) pour compléter une séries fonctions. Le projet était divisé en MVP.
 
