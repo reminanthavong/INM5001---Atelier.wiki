@@ -58,7 +58,7 @@ On s`est fixer un objectif (SPRINT) au deux semaine (parfois 3) pour s`assurer q
 
 ### Le processus de travail avec Git
 
-On n'a mis en place un repertoire GIT avec deux branches (Master et test). La branche test servait au dévoloppement de notre application, donc c'était la branche qui bougait le plus. 
+On n'a mis en place un repertoire GITHUB avec deux branches (Master et test). La branche test servait au dévoloppement de notre application, donc c'était la branche qui bougait le plus. 
 Une fois qu'on que tout le monde a fini leur partie. On révisait le tout en équipe et si tout le monde est satisfait, on le push vers la branche master.
 Durant la session, on n'a pas eu de problème. On avait nos propre heure de travail donc notre GIT n`a jamais 'brisé'.
 
