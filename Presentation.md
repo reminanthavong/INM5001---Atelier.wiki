@@ -40,9 +40,9 @@ L’équipe est formé de quatre membres.
 
 ## Retour obligatoire sur votre expérience avec
 ### L’analyse, la planification et le gestionnaire de tâches
-**Analyse:** Pour arriver à la solution, en équipe on n'a découpé la solution partie par partie. En commencant par le schéma de la BD. Une fois c'était fait, comment on allait faire les requêtes vers la BD. 
+**Analyse:** Comment générer automatiquement un horaire hebdomadaire? On avait une idée globales du produit final. En équipe on n'a découpé la solution partie par partie (BD à Web). En commencant par le schéma de la BD, une fois c'était fait, comment on allait faire (à partir du WEB) les requêtes vers la BD. 
 
-Pour la partie WEB, on a organisé nos fonctions par page (Login, Afficher Horaire, Gestion Horaire, Gestion Employés, Page Employés) et on a décidé d'utiliser du JavaScript (TypeScript).
+Pour la partie WEB, on a décidé d'utiliser du JavaScript (TypeScript). On a organisé nos fonctions par page (Login, Afficher Horaire, Gestion Horaire, Gestion Employés, Page Employés).
 
 Vue qu'on n`était tous nouveau dans la programmation WEB, donc est aller avec du NodeJS avec Express parce que le learning curve était plus facile et pour avoir un livrable. Par la suite, on a choisi VUEJS.
 
